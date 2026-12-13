@@ -1,0 +1,361 @@
+/* reset de base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #050a12; 
+    color: #c4d7eb; 
+    font-family: 'MedievalSharp', Georgia, serif; 
+    line-height: 1.6;
+}
+
+/* header prend toute la largeur */
+header {
+    background-color: #0a1424;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 3px solid #2a5a8c;
+    width: 100%;
+}
+
+header h1 {
+    color: #4da6ff;
+    font-size: 32px;
+}
+
+header p {
+    color: #7a9ab8;
+    margin-top: 10px;
+}
+
+/* lien github en haut a droite */
+.lien-github {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    color: #4da6ff;
+    text-decoration: none;
+    font-size: 16px;
+    border: 2px solid #4da6ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.lien-github:hover {
+    background-color: #4da6ff;
+    color: #050a12;
+}
+
+/* conteneur pour le menu et le main */
+.menu {
+    display: flex;
+    align-items: flex-start;
+}
+
+/* menu a gauche */
+nav {
+    position: sticky;
+    top: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #0b1829;
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    color: #8ca6c0;
+    text-decoration: none;
+    font-size: 18px;
+    border-bottom: 1px solid #14253a; 
+    transition: font-size 0.2s, background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    color: #4da6ff; 
+    font-size: 24px;
+    background-color: #112238; 
+}
+
+/* contenu a droite */
+main {
+    flex: 1;
+    padding: 30px;
+}
+
+section {
+    width: 85%;
+    margin: 40px auto;
+}
+
+section h2 {
+    color: #4da6ff;
+    border-bottom: 2px solid #1a3b5c;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* etoile apres les titres */
+section h2::after {
+    content: " ✦";
+    color: #4da6ff;
+}
+
+/* texte et image cote a cote */
+.cont-flex {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.cont-image {
+    display: flex;
+}
+
+.cont-image img {
+    border: 3px solid #1a3b5c;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.cont-texte {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* texte section apparence */
+#apparence .cont-texte {
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.cont-texte p {
+    margin-bottom: 15px;
+}
+
+/* taille image histoire */
+#image-histoire {
+    width: auto; 
+    height: 300px;
+}
+
+/* taille image pouvoir */
+#image-pouvoir {
+    width: auto; 
+    height: 300px;
+}
+
+/* taille image apparence 1 */
+#image-apparance {
+    width: auto; 
+    height: 729px;
+}
+
+/* taille image apparence 2 */
+#image-apparance2 {
+    height: 427px;
+    justify-content: center;
+    margin-top: auto;
+}
+
+#apparence .cont-flex {
+    align-items: stretch;
+}
+
+/* taille image blaidd */
+#image-blaidd {
+    width: auto;
+    height: 755px;
+}
+
+/* taille image iji */
+#image-iji {
+    height: 425px;
+    justify-content: center;
+    margin-top: auto;
+}
+
+#allies .cont-flex {
+    align-items: stretch;
+}
+
+/* effet survole image */
+.cont-image img:hover {
+    transform: scale(1.05);
+}
+
+/* video et formulaire */
+#video .cont-flex {
+    align-items: flex-start;
+    margin-top: 20px; 
+}
+
+.bloc-video,
+.bloc-formulaire {
+    flex: 1;
+    background-color: #0a1424;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 409px;
+    border: 3px solid #1a3b5c;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin-top: 10px;
+    background-color: #0a1424;
+}
+
+/* liens footer */
+#references a {
+    color: #4da6ff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+#references a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+#references ul {
+    list-style-type: none;
+    padding-left: 40px; 
+}
+
+/* formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 12px;
+    margin-bottom: 4px;
+    color: #4da6ff;
+    font-size: 15px;
+}
+
+form input,
+form select,
+form textarea {
+    padding: 8px;
+    border: 2px solid #1a3b5c;
+    border-radius: 4px;
+    background-color: #050a12; 
+    color: #c4d7eb;
+    font-family: 'MedievalSharp', Georgia, serif;
+    font-size: 15px;
+}
+
+form button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #1e5b9e; 
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+form button:hover {
+    background-color: #4da6ff; 
+    color: #050a12;
+}
+
+/* listes */
+ul {
+    background-color: #0a1424;
+    padding: 20px 40px;
+    border-radius: 8px;
+    list-style-type: square;
+}
+
+/* tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #0a1424;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption {
+    color: #4da6ff;
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+thead {
+    background-color: #0f213d;
+}
+
+thead th {
+    color: #4da6ff;
+    padding: 15px;
+    text-align: left;
+    border-bottom: 2px solid #2a5a8c;
+}
+
+tbody td {
+    padding: 15px;
+    border-bottom: 1px solid #1a3b5c;
+    color: #c4d7eb;
+}
+
+/* ligne couleur */
+tbody tr:nth-child(even) {
+    background-color: #0d182b;
+}
+
+/* survole ligne */
+tbody tr:hover {
+    background-color: #162a42;
+    transition: background-color 0.2s;
+}
+
+footer {
+    background-color: #0a1424;
+    text-align: center;
+    padding: 20px;
+    color: #7a9ab8;
+    font-size: 14px;
+    border-top: 3px solid #2a5a8c;
+    margin-top: auto;
+}
+
+/* icones */
+.reseaux-sociaux {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.reseaux-sociaux a {
+    color: #4da6ff;
+    font-size: 28px;
+    transition: color 0.3s ease;
+}
+
+.reseaux-sociaux a:hover {
+    color: #ffffff;
+}
